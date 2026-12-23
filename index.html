@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bring Your Own Set: two-player chess</title>
+<meta name="description" content="Online chess for two. Each player brings their own themed set of pieces.">
+<meta name="theme-color" content="#17352f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" type="module"></script>
+</head>
+<body>
+<header><h1>Bring Your Own Set</h1><p>Chess for two. You each pick your pieces.</p></header>
+<main>
+  <section class="table" aria-label="Chess board">
+    <div class="strip" id="strip-top"></div>
+    <div class="board" id="board" role="group" aria-label="Board. Use the arrow keys to move between squares and Enter to pick a piece or square."></div>
+    <div class="strip" id="strip-bottom"></div>
+  </section>
+  <aside>
+    <section id="play" aria-label="Game"></section>
+    <section id="moves-section" hidden><h2>Moves</h2><ol id="moves"></ol></section>
+    <section id="set" aria-labelledby="set-title">
+      <h2 id="set-title">Your set</h2>
+      <div class="tabs" id="set-tabs"></div>
+      <div class="sets" id="sets"></div>
+      <h3>Accent colour</h3>
+      <div class="swatches" id="accents"></div>
+      <h3>Board</h3>
+      <div class="swatches" id="boards"></div>
+      <label class="toggle"><input type="checkbox" id="labels"> Show piece letters</label>
+    </section>
+  </aside>
+</main>
+<p class="sr" id="live" role="status" aria-live="polite"></p>
+<dialog id="promo" aria-label="Promote pawn"><h2>Promote to</h2><div class="promo-row" id="promo-row"></div></dialog>
+<noscript>This game needs JavaScript.</noscript>
+</body>
+</html>
